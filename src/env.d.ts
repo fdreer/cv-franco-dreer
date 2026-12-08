@@ -1,8 +1,6 @@
 /// <reference types="astro/client" />
 
-interface Env {
-    LIKES_KV: KVNamespace
-}
+interface Env {}
 
 type Runtime = import('@astrojs/cloudflare').Runtime<Env>
 

@@ -5,8 +5,6 @@ import GitHub from '@/icons/GitHub.astro'
 import Cv from '@/icons/Cv.astro'
 import { Image } from 'astro:assets'
 import myPhoto from '@/assets/img/foto.jpeg'
-import LikeButton from '@/components/buttons/LikeButton.astro'
-import ViewsCounter from '@/components/ViewsCounter.astro'
 import cvData from '@/data/cv.json'
 
 const cv = cvData as CvData
@@ -28,10 +26,6 @@ const cv = cvData as CvData
                     <a href={cv.links.cv_pdf} target="_blank" rel="noreferrer" class="link-btn link-btn--cv" title="Abrir CV en PDF">
                         <Cv /> Descargar CV
                     </a>
-                    <div class="stats-row">
-                        <LikeButton />
-                        <ViewsCounter />
-                    </div>
                 </footer>
             </article>
             <figure class="photo-col">
@@ -89,8 +83,7 @@ const cv = cvData as CvData
         color: var(--color-text);
     }
 
-    /* Solo la foto: la fila de like/views vive abajo con los botones, para no
-       estrangular la columna de texto y forzar al subtítulo a partirse. */
+    /* Solo la foto para no estrangular la columna de texto y forzar al subtítulo a partirse. */
     .photo-col {
         flex-shrink: 0;
         line-height: 0;
@@ -101,12 +94,6 @@ const cv = cvData as CvData
         height: 96px;
         object-fit: cover;
         box-shadow: 0 0 0 1px var(--color-border);
-    }
-    .stats-row {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin-left: auto;
     }
 
     /* Ubicación y mail, en mono como el resto de los metadatos de la página. */
@@ -195,9 +182,6 @@ const cv = cvData as CvData
         footer {
             justify-content: center;
             width: 100%;
-        }
-        .stats-row {
-            margin-left: 0;
         }
         .meta {
             justify-content: center;

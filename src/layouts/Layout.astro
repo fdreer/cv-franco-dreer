@@ -1,5 +1,4 @@
 ---
-import Footer from '@/components/Footer.astro'
 import SEO from '@/components/SEO.astro'
 import DATA from '@/data'
 import cvData from '@/data/cv.json'
@@ -32,7 +31,6 @@ const {title} = Astro.props
         <main>
             <slot />
         </main>
-        <Footer />
         <style is:global>
             :root {
                 --bg-page: #e9e6e0;

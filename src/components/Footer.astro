@@ -1,20 +1,70 @@
 ---
-import Heart from '../icons/HeartPixel.astro'
+import cvData from '@/data/cv.json'
+
+const cv = cvData as CvData
+const year = new Date().getFullYear()
 ---
 
-<footer>
-	<span>Made with</span>
-	<Heart size="small" />
-	<span>by Franco</span>
-
-	<style>
-		footer {
-			padding: 10px;
-			display: flex;
-			justify-content: center;
-			align-items: center;
-			font-size: 1.25rem;
-			gap: 5px;
-		}
-	</style>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p class="footer-copy">{cv.nombre} · {year}</p>
+        <div class="footer-links">
+            <a href={`mailto:${cv.email}`}>{cv.email}</a>
+            <a href={cv.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href={cv.links.github} target="_blank" rel="noreferrer">GitHub</a>
+            <a href={cv.links.cv_pdf} target="_blank" rel="noreferrer" class="footer-pdf">
+                Descargar PDF
+            </a>
+        </div>
+    </div>
 </footer>
+
+<style>
+    .site-footer {
+        margin-top: auto;
+        border-top: 1px solid var(--rule);
+        background: var(--bg-ground);
+    }
+
+    .footer-inner {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 2rem 2.5rem 2.75rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem 2rem;
+        font-size: 0.9375rem;
+        color: var(--ink-muted);
+    }
+
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.25rem;
+        align-items: center;
+    }
+
+    .footer-links a {
+        transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover {
+        color: var(--accent);
+        text-decoration: underline;
+    }
+
+    .footer-pdf {
+        color: var(--accent);
+        font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+        .footer-inner {
+            padding: 1.75rem 1.25rem 2.25rem;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+</style>

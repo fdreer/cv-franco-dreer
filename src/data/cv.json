@@ -10,7 +10,7 @@
         "github": "https://github.com/fdreer",
         "cv_pdf": "/cv.pdf"
     },
-    "perfil": "Profesional con experiencia en administración, contabilidad, impuestos, finanzas y control de gestión, junto con consultoría funcional en Tango Gestión y Odoo. Contador Público y Certified Tech Developer, orientado a la mejora de procesos mediante automatizaciones, integraciones y desarrollo de software a medida.",
+    "perfil": "Contador Público y Certified Tech Developer con experiencia en administración, contabilidad, auditoría, impuestos, finanzas y control de gestión en empresas, junto con consultoría funcional en sistemas ERP (Odoo y Tango Gestión). Orientado al análisis de datos, el reporting y la mejora continua de procesos mediante automatizaciones, integraciones e inteligencia artificial.",
     "experiencia": [
         {
             "rol": "Responsable de Administración y Transformación Digital",
@@ -29,7 +29,7 @@
             "empresa": "Gallo & Dreer Contadores",
             "periodo": "Agosto 2024 – Noviembre 2025",
             "bullets": [
-                "Realicé cierres contables, liquidaciones impositivas y presentación de declaraciones juradas para una cartera de clientes.",
+                "Realicé cierres contables, tareas de auditoría, liquidaciones impositivas y presentación de declaraciones juradas para una cartera de clientes.",
                 "Brindé consultoría funcional en Tango Gestión, incluyendo implementación y parametrización.",
                 "Desarrollé automatizaciones e integraciones aplicadas a los procesos del estudio.",
                 "Implementé y automaticé controles contables e impositivos y elaboré reportes en Power BI.",
@@ -84,20 +84,51 @@
     ],
     "competencias": [
         {
-            "categoria": "Desarrollo y datos",
-            "items": ["JavaScript/TypeScript", "SQL", "Git/GitHub"]
+            "categoria": "Contabilidad, auditoría y gestión",
+            "items": [
+                "Contabilidad",
+                "Auditoría",
+                "Control de gestión",
+                "Administración",
+                "Finanzas",
+                "Impuestos",
+                "Costos y presupuestos",
+                "Conciliaciones bancarias",
+                "Cierres contables"
+            ]
         },
         {
-            "categoria": "Automatización e integración",
-            "items": ["n8n", "Google Apps Script", "APIs REST", "IA"]
+            "categoria": "Análisis de datos y reporting",
+            "items": [
+                "Análisis de datos",
+                "Power BI",
+                "Power Query",
+                "Excel",
+                "KPIs y métricas",
+                "Business Analytics"
+            ]
         },
         {
-            "categoria": "Consultoría funcional",
-            "items": ["Odoo", "Tango Gestión"]
+            "categoria": "Sistemas ERP y consultoría",
+            "items": [
+                "Sistemas ERP",
+                "Odoo",
+                "Tango Gestión",
+                "Estandarización de procesos"
+            ]
         },
         {
-            "categoria": "Análisis de datos",
-            "items": ["Power BI", "Power Query", "Excel"]
+            "categoria": "Automatización, IA y desarrollo",
+            "items": [
+                "Automatización de procesos",
+                "Inteligencia Artificial (IA)",
+                "n8n",
+                "Google Apps Script",
+                "APIs REST",
+                "SQL",
+                "JavaScript/TypeScript",
+                "Git/GitHub"
+            ]
         }
     ]
 }

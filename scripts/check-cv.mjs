@@ -74,7 +74,10 @@ str(cv.formacion[1].detalle, "formación Certified Tech Developer: falta descrip
 assert.deepEqual(insignias.map(({ titulo }) => titulo), ["Tango Consultor"], "debe mostrarse solo la insignia Tango Consultor");
 assert.equal(cv.cursos.find(({ titulo }) => titulo === "Tango Gestión")?.detalle, undefined, "Tango Gestión no debe repetir la lista de credenciales");
 assert.deepEqual(cv.competencias.map(({ categoria }) => categoria), [
-  "Desarrollo y datos", "Automatización e integración", "Consultoría funcional", "Análisis de datos",
+  "Contabilidad, auditoría y gestión",
+  "Análisis de datos y reporting",
+  "Sistemas ERP y consultoría",
+  "Automatización, IA y desarrollo",
 ], "categorías de competencias inesperadas");
 assert.ok(!cv.competencias.some(({ items }) => items.some(item => /python/i.test(item))), "Python no debe figurar como competencia");
 
